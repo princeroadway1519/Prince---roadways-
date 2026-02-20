@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prince Roadways | 24 Hours Local Goods Transport</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{background:#f4f7fb;color:#333;scroll-behavior:smooth;}
+
+header{
+background:linear-gradient(90deg,#0d47a1,#1976d2);
+color:#fff;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+width:100%;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:22px;
+font-weight:700;
+}
+
+.logo span{
+background:#fff;
+color:#0d47a1;
+padding:8px 12px;
+border-radius:50%;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{color:#ffd54f;}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1601582585289-1e9bcded2f4f?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+animation:fadeIn 2s ease-in-out;
+padding:20px;
+}
+
+.hero h1{font-size:45px;margin-bottom:15px;}
+.hero p{font-size:18px;margin-bottom:25px;}
+
+.btn{
+background:#ffd54f;
+color:#000;
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{background:white;}
+
+section{padding:80px 20px;text-align:center;}
+
+.services{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+width:280px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:.3s;
+}
+
+.card:hover{transform:translateY(-10px);}
+
+.slider{
+width:100%;
+height:400px;
+overflow:hidden;
+position:relative;
+}
+
+.slides{
+display:flex;
+width:300%;
+animation:slide 12s infinite;
+}
+
+.slides img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+button{
+background:#0d47a1;
+color:white;
+padding:12px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+
+button:hover{background:#1976d2;}
+
+footer{
+background:#0d47a1;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+@keyframes slide{
+0%{transform:translateX(0);}
+33%{transform:translateX(-100%);}
+66%{transform:translateX(-200%);}
+100%{transform:translateX(0);}
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">
+<span>🚚</span> Prince Roadways
+</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>24 Hours Local Goods Transport Service</h1>
+<p>Safe • Secure • Reliable Business Transport Solutions</p>
+<a href="tel:9142363260" class="btn">Call Now 9142363260</a>
+</section>
+
+<section class="slider">
+<div class="slides">
+<img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80">
+<img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1600&q=80">
+<img src="https://images.unsplash.com/photo-1601582585289-1e9bcded2f4f?auto=format&fit=crop&w=1600&q=80">
+</div>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<p>
+ Prince Roadways is an attractive and professional local goods business company. We offer 24-hour, secure, and timely delivery services. Our goal is to provide fast, safe, and affordable logistics solutions.
+</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">
+<h3>Local Goods Transport</h3>
+<p>Fast and secure local delivery service.</p>
+</div>
+<div class="card">
+<h3>Business Transport Solutions</h3>
+<p>Reliable transport support for businesses.</p>
+</div>
+<div class="card">
+<h3>24 Hours Service</h3>
+<p>Round the clock safe & secure transport service.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Online Booking</h2>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="tel" placeholder="Mobile Number" required>
+<textarea placeholder="Transport Details"></textarea>
+<button type="submit">Submit Booking</button>
+</form>
+
+<h3 style="margin-top:40px;">Contact Details</h3>
+<p>📞 +91 9142363260</p>
+<p>📧 princeroadway1519@gmail.com</p>
+
+<iframe 
+src="https://www.google.com/maps?q=Jenmco%20Azad%20Basti%20Gurudwara%20Road%20No%201&output=embed"
+width="100%" height="300" style="border:0;" loading="lazy"></iframe>
+
+</section>
+
+<footer>
+<p>© 2026 Prince Roadways | All Rights Reserved</p>
+</footer>
+
+<a href="https://wa.me/919142363260" class="whatsapp" target="_blank">
+Chat on WhatsApp
+</a>
+
+</body>
+</html>
